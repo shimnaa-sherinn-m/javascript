@@ -179,7 +179,7 @@
 
 // loop
 
-
+//1'
 // for(let i=0;i<=10;i++)
 //     console.log(i);
     
@@ -243,7 +243,475 @@
 
 
 
-4.
+// 4.
+
+// let n = 5
+// for(let i = 1;i<=10;i++){
+//     console.log(n + "x" + i + "=" + (n * i) );
+    
+    
+// }
 
 
-for(let)
+//2.loop
+//while
+
+// var i = 10
+//  while (i>=10){
+//     console.log(i);i++;
+    
+//  }
+
+
+//3.loop
+//do
+
+// var i = 8
+//  do{
+//      console.log(i);i++
+    
+//  }while(i<5)
+
+
+
+
+//prompt
+
+//nested for
+
+// for (let i = 0;  i<=3; i++) {
+//     console.log(i);
+    
+//     for (let j = 0; j<=2 ; j++) {
+//         console.log("*");
+        
+        
+//     }
+    
+// }
+
+
+ // pyramid
+
+//  let rows = 6;
+//  for (let i = 0;  i<rows ; i++) {
+//     let pattern ="";
+
+//     for (let j = 1; j <=i ; j++) {
+// pattern +="* ";
+
+//  }
+//     console.log(pattern);
+    
+    
+//  }
+
+// let rows = 6;
+//  for (let i = rows;  i>= 1 ; i--) {
+//     let pattern ="";
+
+//     for (let j = 1; j <=i ; j++) {
+// pattern +="* ";
+
+//  }
+//     console.log(pattern);
+    
+    
+//  }
+
+
+//  1.
+//   let rows = 6;
+//   for (let i = 0;  i<rows ; i++) {
+//     let pattern ="";
+
+//      for (let j = 1; j <=i ; j++) {
+//  pattern +="* ";
+
+//   }
+//      console.log(pattern);
+    
+    
+//   }
+
+// 4.
+// let rows = 5;
+//  for (let i = rows;  i>= 1 ; i--) {
+//     let pattern ="";
+
+//     for (let j = 1; j <=i ; j++) {
+//  pattern +="* ";
+
+//   }
+//     console.log(pattern);
+    
+    
+//  }
+
+
+// let rows = 7;
+//  for (let i = rows;  i>= 1 ; i--) {
+//     let pattern =" * * ";
+
+//     for (let j = 1; j <=i ; j++) {
+//  pattern +=" * ";
+
+//   }
+//     console.log(pattern);
+    
+    
+//  }
+
+
+// let rows = 5;
+//  for (let i = 1;  i <=rows ; i++) {
+//     let str ="";
+
+//     for (let space = 1; space <= rows - i ; space++) {
+//  str +=" ";
+//   }
+// for (let star = 1; star <= 2 * i; star++) {
+//     str +=" * ";
+    
+// }
+
+
+
+//     console.log(str);
+    
+    
+//  }
+
+
+
+//  let n = 5;
+//  for (let i = 1;  i <=n ; i++) {
+//     let row ="";
+
+//     for (let j = 1; j <= i ; j++) {
+//  row +="* ";
+//   }
+
+//  console.log(row);
+//  }
+
+// strings
+
+
+// let str = 'Helloooo'
+// console.log(str.length);
+
+//  console.log(str.toUpperCase());
+//  console.log(str.toLowerCase());
+//  console.log(str.charAt(4));//charat-index value
+
+// //  let str1 = "hello world"
+//  console.log("hello world".indexOf("world"));
+//  console.log("hello world".includes("world"));
+//  console.log("hello".endsWith("le"));
+//  console.log("i like apples".replace("mangos"));
+ 
+//  for (let i = 0; i < str.length; i++) {
+//     console.log(str[i]);
+    
+    
+//  }
+
+//  console.log(str.slice(1,5));
+ 
+//  let str1 = "     javascript"
+//  console.log(str1.trim());
+ 
+ 
+            
+ 
+  //reverse string
+  
+//   let str = 'hellooo'
+//   console.log(str.split('').reverse().join(''));
+//   console.log(str.repeat(5));
+  
+
+  
+//pyramids
+//<<< right half pyramid
+// right half pyramid
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = 1; i <= n; i++) {
+//     str += "* " .repeat(i)+ "\n"   
+// }
+// console.log("Right half pyramid:\n" + str);
+
+
+//<<<left half pyramid
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = 1; i <= n; i++) {
+//     str += "  " .repeat(n-i)+ " *" .repeat(i)+"\n" 
+// }
+// console.log("left half pyramid:\n" + str);
+
+
+//<<< full pyramid
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = 1; i <= n; i++) {
+//     str += " " .repeat(n-i)+ " *" .repeat(i)+"\n"  
+// }
+// console.log("full pyramid:\n" + str);
+
+// <<< inverted right half pyramid
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = n; i >= 1; i--) {
+//     str += "* " .repeat(i)+ "\n"   
+// }
+// console.log("inverted right half pyramid:\n" + str);
+
+
+// <<< inverted left half pyramid
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = n; i >= 1; i--) {
+//     str += "  " .repeat(n-i)+"* ".repeat(i)+ "\n"   
+// }
+// console.log("inverted left half pyramid:\n" + str);
+
+//<<<inverted full pyramid
+
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = n; i >= 1; i--) {
+//     str += " " .repeat(n - i)+ "* " .repeat(i)+"\n"   
+// }
+// console.log("inverted full pyramid:\n" + str);
+
+//<<<rhombus pattern
+// let n = 7
+// let str = "";
+
+// str = "";
+// for (let i = 1; i <= n; i++) {
+//     str += " " .repeat(n - i)+ "* " .repeat(n)+"\n"   
+// }
+// console.log("rhombus pyramid:\n" + str);
+
+//<<<diamond pattern
+// let n = 7
+// let str = "";
+
+// str = "";
+// //upper pyramid
+// for (let i = 1; i <= n; i++) {
+//     str += " " .repeat(n - i)+ "* " .repeat(i)+"\n"   
+// }
+// //lower inverted pyramid
+// for (let i = n-1; i >= 1; i--) {
+//     str += " " .repeat(n - i)+ "* " .repeat(i)+"\n"   
+// }
+// console.log("diamond pyramid:\n" + str);
+
+
+
+
+// let n = 5;
+// for (let i = n; i >= 1; i--) {
+//     let row = "";
+
+//     for (let j = 1; j < = i; j++)
+//         row += "*";
+//     console.log(row);
+    
+    
+// }
+
+
+// array elements
+
+// const arr = [1,4,3,7,5,6,9]
+
+// console.log(arr.reverse());
+// console.log(arr.sort());
+
+
+// let array1 = [
+//     {name:'A',score:30},
+//     {name:'B',score:20},
+//     {name:'C',score:40},
+//     {name:'D',score:70},
+// ]
+// console.log(array1.length);
+
+
+
+// for (let i = 0; i < array1.length; i++) {
+//     console.log(array1[i]);
+    
+    
+// }
+
+
+// // push method
+
+// array1.push({name:'E',score:50})
+// console.log(array1);
+
+
+// // pop method
+
+// array1.pop()
+// console.log(array1);
+
+// // unshift
+
+// array1.unshift({name:'f',score:40})
+// console.log(array1);
+
+
+// // shift
+// array1.shift()
+// console.log(array1);
+
+
+// // slice method
+
+// let slicedarray = array1.slice(0,2)
+// console.log(slicedarray);
+
+
+// // // // splice method
+
+// array1.splice(0,2,)
+// console.log("splice",array1);
+
+
+// // some and every
+
+// let info = array1.some(function (obj) {
+//  if(obj.score>60) {
+//     return true
+//  }else{
+//     return false
+//  }  
+// })
+// console.log(info);
+
+
+// const aa = ["elephant","cat","lion","tiger"]
+// console.log(aa[3]);
+// aa[3] = "rabbit"
+// console.log(aa);
+
+// const subject = ["Math","Science","English","History","Computer"]
+// // 
+// console.log(subject.reverse());
+//  console.log(subject.sort());
+
+
+
+// let student = [
+//     {name:"Alice",score: 85},
+//     {name:"Bob",score: 85},
+//     {name:"Charlie",score: 85},
+//     {name:"David",score: 85},
+// ]
+//  student.push({name:"eve",score:95})
+// console.log(student);
+
+// student.pop()
+// console.log(student);
+
+
+
+// student.unshift({name:'Zara',score:100})
+// console.log(student);
+
+
+// // shift
+// student.shift()
+// console.log(student);
+
+//  let slicedarray = student.slice(0,2)
+// console.log(slicedarray);
+
+//  student.splice(2,1,{name:"max",score:88})
+
+// console.log("splice",student);
+
+// let info = student.every(function (obj) {
+//  if(obj.score>50) {
+//     return true
+//  }else{
+//     return false
+//  }  
+// })
+// console.log(info);
+
+
+// subject[1] = "Literature"
+// console.log(subject);
+
+
+// //22.loop
+
+
+// student.forEach(student => {
+//   console.log(`Name: ${student.name}, Score: ${student.score}`);
+// }
+
+
+// swaping...
+//_______________
+
+// let a = 10
+// let b = 20
+// let temporary = a
+// a = b
+// console.log(a);
+// b = temporary
+// console.log(b);
+
+// let factorial = 1;
+
+// for (let i = 1; i <= 5; i++) {
+//     factorial *= i;
+// }
+
+// console.log("Factorial of 5 is:", factorial);
+
+
+// let factorial = 1;
+
+// for (let i = 1; i <= 5; i++) {
+//   factorial *= i;
+//   console.log(`Factorial of ${i} = ${factorial}`);
+// }
+
+
+
+
+
+const str = "our library";
+const vowels = "aeiou";
+let result = [];
+
+ for (let arr of str.toLowerCase()) {
+  if (vowels.includes(arr)) {
+    result.push(arr);
+  }
+}
+
+console.log(result); 
